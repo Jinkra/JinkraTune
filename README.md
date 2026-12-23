@@ -20,7 +20,7 @@ Paper 1.18.2 以上（Leaf、Purpur 等同系核心也可以），Java 17 以上
 
 ## 安装
 
-编译出 jar，放进服务器的 `plugins` 文件夹，重启。
+从 [Releases](https://github.com/Jinkra/JinkraTune/releases) 下载 `JinkraTune.jar`，放进服务器的 `plugins` 文件夹，重启。
 
 旧名 SlattTune。换的时候删掉旧 jar，**不要两个一起装**。
 
