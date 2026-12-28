@@ -16,6 +16,12 @@ Paper 1.18.2 以上（Leaf、Purpur 等同系核心也可以），Java 17 以上
 
 适合玩家分散跑图的生存服。大家聚在一起看表演的场合不建议装：降距离后，远处的实体会停住，远处的建筑也会看不见。
 
+### 动态内存
+
+用 ZGC 启动的子服，可以不重启就调整占用的内存。把目标字节数写进 `plugins/JinkraTune/heap`，插件每 3 秒读一次，改 `SoftMaxHeapSize`，调低后用不到的内存会还给系统。目标不是硬限制，真不够用时仍会超过它，直到启动参数里的 `-Xmx`。没用 ZGC 或没有这个文件时不起作用。[JMSL](https://github.com/Jinkra/JMSL) 1.2.0 以上会自动写。
+
+### 停用
+
 在 `plugins/JinkraTune` 里放一个名为 `off` 的空文件，就恢复原值，只上报、不调整。运行情况写在同一文件夹的 `status.json`，服务器部署器 [JMSL](https://github.com/Jinkra/JMSL) 用它显示状态。
 
 ## 安装
