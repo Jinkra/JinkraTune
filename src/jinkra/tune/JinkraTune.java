@@ -1,4 +1,4 @@
-package cn.slatt.tune;
+package jinkra.tune;
 
 import com.sun.management.HotSpotDiagnosticMXBean;
 import java.io.IOException;
